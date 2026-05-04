@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Match | Memory Challenge</title>
+    <meta name="description" content="A dynamic, infinite-level memory card matching game with sleek design and increasing difficulty.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="game-header">
+        <div class="stat-box">
+            <div class="stat-label">Level</div>
+            <div id="level-display" class="stat-value">1</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-label">Moves</div>
+            <div id="moves-display" class="stat-value">0</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-label">Time</div>
+            <div id="timer-display" class="stat-value">00:00</div>
+        </div>
+        <div class="stat-box">
+            <div class="stat-label">Best</div>
+            <div id="best-display" class="stat-value">1</div>
+        </div>
+    </header>
+
+    <main id="game-board">
+        <!-- Cards will be injected here by JS -->
+    </main>
+
+    <div class="controls">
+        <button id="restart-btn" class="secondary">Restart Game</button>
+    </div>
+
+    <!-- Modals -->
+    <div id="level-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title">Level Complete!</h2>
+            <p id="modal-message">Ready for the next challenge?</p>
+            <button id="next-btn">Next Level</button>
+        </div>
+    </div>
+
+    <div id="game-over-modal" class="modal">
+        <div class="modal-content">
+            <h2>Game Over</h2>
+            <p>You ran out of time!</p>
+            <button id="retry-btn">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
